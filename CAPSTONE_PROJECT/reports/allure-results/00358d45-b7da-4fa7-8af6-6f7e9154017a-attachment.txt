@@ -1,0 +1,4 @@
+launching browser...
+Verifyed home page
+Verifyed New User Signup!
+Verifyed Email Address already exist!

@@ -1,0 +1,7 @@
+launching browser...
+verifyed all product successfully
+Verifyed SEARCHED PRODUCTS successfully
+Verifyed  that  products related to search are visible successfully
+Verifyed that product is visisble to cart successfully
+Verifyed that product is visisble to cart successfully
+Verifyed that cart is empty successfully

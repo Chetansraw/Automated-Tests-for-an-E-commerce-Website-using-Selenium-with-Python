@@ -1,0 +1,6 @@
+launching browser...
+Verifyed tthe home page title
+Verifyed the login page title
+Verifyed the logged in as username
+Verifyed the logout
+Verifyed the login page 

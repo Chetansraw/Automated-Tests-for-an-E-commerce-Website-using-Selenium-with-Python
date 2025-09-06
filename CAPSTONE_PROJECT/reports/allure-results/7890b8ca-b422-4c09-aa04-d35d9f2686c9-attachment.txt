@@ -1,0 +1,6 @@
+launching browser...
+Verifyed that Brands are visible on left side bar successfully
+Verifyed user navigated to first brand page sucessfully
+Verifyed user navigayed to brand products are dispalyed successfully
+Verifyed that user navigated to second brand page sucessfully
+Verifyed user navigated to brand products are displayed successfully

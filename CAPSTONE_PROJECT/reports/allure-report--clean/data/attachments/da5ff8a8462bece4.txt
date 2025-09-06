@@ -1,0 +1,4 @@
+launching browser...
+Verifyed user navigated to ALL PRODUCTS page scuccessfully
+Verifyed user navigated to WRITE YOUR REVIEW page scuccessfully
+Verifyed success message successfully

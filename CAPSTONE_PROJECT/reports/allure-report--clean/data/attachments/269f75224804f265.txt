@@ -1,0 +1,4 @@
+launching browser...
+Verifyed home page successfully
+Verifyed cart page successfully
+Verifyed that product is removed from the cart successfully

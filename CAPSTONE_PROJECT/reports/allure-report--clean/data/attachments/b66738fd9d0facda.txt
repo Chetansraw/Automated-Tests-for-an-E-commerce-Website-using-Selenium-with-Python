@@ -1,0 +1,4 @@
+launching browser...
+Verifying HomePage
+Verifying Subscription text
+Verifying Subscription Success Message

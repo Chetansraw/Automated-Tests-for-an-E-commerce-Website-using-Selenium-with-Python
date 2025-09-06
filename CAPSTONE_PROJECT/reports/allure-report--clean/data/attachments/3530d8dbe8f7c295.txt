@@ -1,0 +1,5 @@
+launching browser...
+verifyed home page
+verifyed get in touch 
+verifyed success message
+verifyed home page

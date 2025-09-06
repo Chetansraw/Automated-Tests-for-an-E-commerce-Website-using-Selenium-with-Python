@@ -1,0 +1,3 @@
+launching browser...
+Verifyed the Home Page
+Verifyed the Test Case Page

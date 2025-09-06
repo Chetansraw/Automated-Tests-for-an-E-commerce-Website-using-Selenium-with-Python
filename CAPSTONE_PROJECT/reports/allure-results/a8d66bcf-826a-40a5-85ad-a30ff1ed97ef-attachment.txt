@@ -1,0 +1,6 @@
+launching browser...
+Verifyed home page successfully
+Verifyed logged as username is successfully
+verifyed cart page successfully
+verifyed address and review page successfully
+verifyed places ordered successfully

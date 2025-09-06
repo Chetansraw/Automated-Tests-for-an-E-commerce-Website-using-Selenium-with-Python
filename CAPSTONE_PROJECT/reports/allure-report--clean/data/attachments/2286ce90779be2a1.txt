@@ -1,0 +1,6 @@
+launching browser...
+Verifyed Account Created successfully
+Verifyed Logged as Username
+Verifyed Cart Page is displayes successfully
+Verifyed Delivery and Billing Address is same successfully
+Verifyed Account Deleted successfully

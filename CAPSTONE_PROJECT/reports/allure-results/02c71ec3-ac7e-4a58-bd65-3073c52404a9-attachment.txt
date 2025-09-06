@@ -1,0 +1,5 @@
+launching browser...
+Verifyed home page
+verifyed product page
+verifyed search product
+Verifyed all the products related to search are visible

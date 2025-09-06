@@ -1,0 +1,5 @@
+launching browser...
+Verifyes home page successfully
+Verifyed SUBSCRIPTION is visible successfully
+verifyed that the page is scrolled up
+Verifyed Full-Fledged practice website for Automation Engineers is visible on screen successfully

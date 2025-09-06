@@ -1,0 +1,4 @@
+launching browser...
+verifyed home page title
+verifyed login to your account
+verifyed incorrect login

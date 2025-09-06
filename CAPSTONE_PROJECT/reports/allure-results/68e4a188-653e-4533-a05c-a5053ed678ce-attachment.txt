@@ -1,0 +1,4 @@
+launching browser...
+verifyed home page successfully
+verifyed login to account page successfully
+verifyed logged as username successfully

@@ -1,0 +1,11 @@
+launching browser...
+verifyed home page
+verifyed product page
+verifyed product list
+ User is landed to product detail page
+verifyed product name
+verifyed category
+verifyed price
+verifyed availabilty
+verifyed condition
+verifyed brand

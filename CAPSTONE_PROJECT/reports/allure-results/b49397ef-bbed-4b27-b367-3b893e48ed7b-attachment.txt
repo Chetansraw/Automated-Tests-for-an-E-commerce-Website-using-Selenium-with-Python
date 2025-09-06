@@ -1,0 +1,9 @@
+launching browser...
+Verfiyed home page visible successfully
+Verfiyed cart page visible successfully
+Verfiyed account created successfully
+Verfiyed logged username successfully
+Verfiyed address details successfully
+Verfiyed review your order successfully
+Verfiyed order placed successfully
+Verfiyed account deleted successfully

@@ -1,0 +1,7 @@
+launching browser...
+Verifyed Acccount Created
+Verifyed logged username succesfully
+Verifyed that cart page is displayed successfully
+Verifyed both address details and review your order successfully
+Verifyed the order placed successfully
+Verifyed Account Deleted successfully

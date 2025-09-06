@@ -1,0 +1,3 @@
+launching browser...
+Verifyed Recommended Items Title successfully
+Verifyed Product Display successfully

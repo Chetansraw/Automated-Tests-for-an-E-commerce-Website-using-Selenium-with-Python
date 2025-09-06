@@ -1,0 +1,9 @@
+launching browser...
+Verifyed home page successfully
+Verifyed both products successfully
+Verifyed first product price successfully
+Verifyed first product quantity successfully
+Verifyed total price successfully
+Verifyed second product quantity successfully 
+Verifyed second product quantity successfully
+Verifyed second product total price successfully

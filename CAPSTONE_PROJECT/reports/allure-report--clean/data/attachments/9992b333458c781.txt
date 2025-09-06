@@ -1,0 +1,5 @@
+launching browser...
+Verifyed home pages successfully
+Verifyed product details page opened successfully
+Verifyed product added to cart successfully
+Verifyed product quantity successfully

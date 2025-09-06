@@ -1,0 +1,4 @@
+launching browser...
+verfied home page
+verified subscription
+verifiedsuccess message 'You have been successfully subscribed!' is visible

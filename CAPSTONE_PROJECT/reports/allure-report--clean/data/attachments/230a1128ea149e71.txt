@@ -1,0 +1,10 @@
+launching browser...
+Verifyed the home page successfully
+Verifyed the cart page dispalyed successfully
+Verifyed the account created successfully
+Verifyed the logged as username successfully
+Verifyed the address details successfully
+Verifyed the review your order successfully
+Verifyed the succes message successfully
+Invoice download successfully
+Verifyed the account deleted successfully

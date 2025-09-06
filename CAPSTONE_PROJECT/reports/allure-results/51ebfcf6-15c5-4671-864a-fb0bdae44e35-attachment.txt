@@ -1,0 +1,4 @@
+launching browser...
+Verifyed that categories are visible on left side bar successfully
+Verifyed that category page is displayed and confirm text 'WOMEN - DRESS PRODUCTS' successfully
+verifyed  that category page is displayed and confirm text 'MEN - DRESS PRODUCTS' successfully 

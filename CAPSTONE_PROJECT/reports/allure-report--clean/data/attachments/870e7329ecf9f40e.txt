@@ -1,0 +1,7 @@
+launching browser...
+Verify that home page is visible successfully
+Verify 'New User Signup!' is visible
+Verifyed ENTER ACCOUNT INFORMATION successfully
+Verifyed ACCOUNT CREATED! successfully
+Logged in as Chetan
+Verifyed ACCOUNT DELETED! successfully
